@@ -13,3 +13,5 @@ This repository hosts the free flashcard companion to **Quest Ready** by Aaron K
 The glossary adaptation incorporates JMdict under CC BY-SA 4.0. See the credits for details.
 
 Version 1.2 includes language-proofreading refinements and retains the original note IDs and page references.
+
+- [Download the printable hiragana and katakana wall charts](kana-wall-charts.pdf) (two-page PDF).
