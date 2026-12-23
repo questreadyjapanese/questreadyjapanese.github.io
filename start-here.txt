@@ -1,0 +1,68 @@
+QUEST READY
+Learn Japanese by way of videogames
+Anki companion — First Edition · v1.0
+Aaron K Green
+
+GET STARTED
+1. Install Anki for your device from https://apps.ankiweb.net/.
+   The desktop app and AnkiDroid for Android are free.
+   The official AnkiMobile app for iOS is paid.
+2. Extract this ZIP. Open "Quest Ready - First Edition Anki.apkg"
+   in Anki using File > Import (desktop), or open the .apkg in
+   AnkiDroid / AnkiMobile. AnkiWeb alone cannot import packages;
+   first import into an app, then optionally sync your collection.
+3. Open the Quest Ready parent deck to see the nested units.
+   Choose ONE subdeck to study, rather than starting all cards at once.
+4. Read the Japanese before revealing the answer. Mark your confidence
+   honestly so Anki schedules the next repetition appropriately.
+
+HOW TO STUDY ALONGSIDE THE BOOK
+00 Reading foundations
+    Start with hiragana, then katakana, then kanji components.
+    Basic kana first; add voiced sounds and combinations once familiar.
+    The component cards ask you to recognise a semantic clue, not
+    memorise a single universal reading.
+01–26 Chapter decks
+    Work through the learning checkpoints (where present), focus
+    vocabulary and reading practice. The chapter labels follow the book.
+    Focus words are the primary terms explicitly introduced by the
+    chapter. Extended vocabulary is additional reference practice;
+    do not feel you need to memorise it before moving on.
+    Specific drill decks cover character creation, particles, counters,
+    calendar labels and verb conjugation.
+    Chapter 26 includes the complete quest notice needed for its exercises.
+
+WHAT THE CARDS SHOW
+    Vocabulary: Japanese first, then reading, game-related meaning,
+    chapter/topic and a matching book example where available.
+    Reading practice: a fictional game phrase or screen, then the
+    meaning with reading support. Practice missions include any
+    text or context required to answer.
+    Kana: written sound first, then romanisation and notes if needed.
+    Kanji: starter characters, component families and combinations.
+    Conjugation/counters: a specific recall prompt and the answer.
+    Book references point to the First Edition's 380-page PDF.
+    The 2,500 reference headwords occur once each as vocabulary
+    entries. Some related exercises intentionally revisit a term
+    to practise a different skill.
+
+PACE
+    Consider 5–10 new cards at a time and keep reviews manageable.
+    The cards complement playing games; they are not an obligation
+    to finish a deck before you pick up a controller.
+    The package contains no audio recordings and no stored learning
+    history. It uses text, Japanese readings and mobile-friendly
+    card layouts. It is designed for current Anki versions.
+
+UPDATES
+    Keep a backup of your own collection before importing an update.
+    The package uses stable note identifiers so updated editions can
+    revise the existing cards instead of creating new duplicates.
+    Follow Anki's import options to update notes and avoid importing
+    another person's scheduling history.
+
+    See "Deck contents.txt" for the breakdown and "Credits and licence.txt"
+    for attribution and reuse terms.
+
+Official Anki documentation:
+https://docs.ankiweb.net/

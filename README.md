@@ -1,0 +1,13 @@
+# Quest Ready — Anki companion
+
+Learn Japanese by way of videogames.
+
+This repository hosts the free flashcard companion to **Quest Ready** by Aaron K Green. The first edition companion includes 3,493 cards, with the full 2,500-word reference and chapter-specific practice.
+
+- [Download the complete companion ZIP](quest-ready-anki.zip)
+- [Download the Anki package directly](quest-ready-anki.apkg)
+- [Start here](start-here.txt)
+- [Deck contents](deck-contents.txt)
+- [Credits and licence](credits.txt)
+
+The glossary adaptation incorporates JMdict under CC BY-SA 4.0. See the credits for details.

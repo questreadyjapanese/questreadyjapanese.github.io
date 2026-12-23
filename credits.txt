@@ -1,0 +1,37 @@
+QUEST READY — FIRST EDITION ANKI COMPANION
+Aaron K Green
+
+VOCABULARY REFERENCE
+This package includes the selected and adapted Japanese-English
+vocabulary reference from Quest Ready. The reference incorporates
+JMdict, copyright James William Breen and the Electronic Dictionary
+Research and Development Group (EDRDG). The source used in the book
+was JMdict-simplified English 3.6.2 (15 December 2026).
+Changes include selection and organisation by game topic, shortened
+or refined glosses, corrections, additional editorial terms and
+study-card presentation.
+
+The JMdict-derived vocabulary data (headwords, readings and glosses)
+is distributed under Creative Commons Attribution-ShareAlike 4.0
+International. Attribution and the licence must be kept when
+redistributing or adapting that material.
+https://www.edrdg.org/edrdg/licence.html
+https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
+https://creativecommons.org/licenses/by-sa/4.0/
+https://github.com/scriptin/jmdict-simplified/releases
+
+The original course questions, original game-style examples, teaching
+explanations and visual design are separate original course material,
+from Quest Ready by Aaron K Green. No exclusive claim is made over
+dictionary data or ordinary Japanese words.
+
+KANJI COMPONENTS
+The selection of component families follows the book's analysis of
+KanjiVG metadata (Ulrich Apel and contributors), licensed CC BY-SA 3.0.
+No KanjiVG stroke illustrations are included. The component-identification
+data derived from KanjiVG is credited under that licence.
+https://kanjivg.tagaini.net/
+https://creativecommons.org/licenses/by-sa/3.0/
+
+This is an independent educational companion for Anki-compatible
+software, not an official Anki or videogame publisher product.
