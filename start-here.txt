@@ -1,6 +1,6 @@
 QUEST READY
 Learn Japanese by way of videogames
-Anki companion — First Edition · v1.4
+Anki companion — First Edition · v1.5
 Aaron K Green
 
 GET STARTED
@@ -28,6 +28,12 @@ HOW TO STUDY ALONGSIDE THE BOOK
     Focus words are the primary terms explicitly introduced by the
     chapter. Extended vocabulary is additional reference practice;
     do not feel you need to memorise it before moving on.
+    Before each guided mission, review the Japanese on the printed focus
+    page. The new Mission preparation subdecks teach additional terms.
+    Existing vocabulary cards are tagged rather than duplicated: in Browse,
+    search tag:mission_prep_ch02 (change 02 to the chapter number), or
+    tag:mission_prep_character_creation for character creation. On desktop,
+    you can also create a filtered deck using the same tag search.
     Specific drill decks cover character creation, particles, counters,
     calendar labels and verb conjugation.
     Chapter 26 includes the complete quest notice needed for its exercises.
@@ -76,3 +82,9 @@ question. All existing note identities and page references are retained.
 
 V1.4: five exercises revised for variety (Chapters 10, 17, 19, 25 and 26).
 All stable note IDs and printed page references remain unchanged.
+
+V1.5: all 26 guided chapter missions and the character creation mission
+now have preparation vocabulary before the screen. Adds 62 recognition
+cards and tags 142 existing cards for 204 distinct preparation terms.
+All 3,493 existing note identities and printed page references are retained;
+3,555 total cards. Existing study history is preserved by normal updates.
