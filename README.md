@@ -15,3 +15,7 @@ The glossary adaptation incorporates JMdict under CC BY-SA 4.0. See the credits 
 Version 1.2 includes language-proofreading refinements and retains the original note IDs and page references.
 
 - [Download the printable hiragana and katakana wall charts](kana-wall-charts.pdf) (two-page PDF).
+
+- [Download the printable particle wall chart](particle-wall-chart.pdf) (two-page PDF).
+
+Version 1.3 updates Chapter 1 question 5 without changing note IDs or page references.
