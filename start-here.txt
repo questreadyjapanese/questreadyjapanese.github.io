@@ -1,6 +1,6 @@
 QUEST READY
 Learn Japanese by way of videogames
-Anki companion — First Edition · v1.8
+Anki companion — First Edition · v1.9
 Aaron K Green
 
 GET STARTED
@@ -105,3 +105,7 @@ V1.8: three-pass editorial review, revised exercises, 36 supplementary
 reference entries (20 new recognition cards, 16 existing cards reused).
 3,580 total cards. All 3,560 prior note identities remain unchanged.
 The First Edition proof now has 389 pages.
+
+V1.9: a fresh beginner read and three proofreading passes clarified a small
+set of vocabulary, grammar notes and a question. All 3,580 note IDs and
+389 printed pages are unchanged.

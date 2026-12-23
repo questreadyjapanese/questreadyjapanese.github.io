@@ -29,3 +29,5 @@ Version 1.6 clarifies the order of grammar teaching and supplies preparation for
 Version 1.7 adds all 92 basic kana memory clues to the existing cards and updates printed references for the 385-page book. All note identities are retained.
 
 Version 1.8 revises the exercises and language details after the three-pass editorial audit, with 36 additional essential reference terms, 20 new cards and 16 existing cards reused. The 389-page book retains every earlier chapter and original glossary location.
+
+Version 1.9 completes a fresh beginner read and further proofreading, with minor terminology, question and lesson clarifications. All 3,580 note IDs and printed page locations remain unchanged.
