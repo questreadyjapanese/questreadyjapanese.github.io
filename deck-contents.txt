@@ -1,8 +1,9 @@
 QUEST READY — Companion deck contents
 
-3,560 cards • 26 chapters plus reading foundations
+3,580 cards • 26 chapters plus reading foundations
 
-Vocabulary headwords: 2500
+Core vocabulary headwords: 2500
+Essential game vocabulary: 36 (20 new cards, 16 existing cards reused)
 Kana recognition and marks: 230
 Kanji and component practice: 35
 Original phrases and game screens: 205
@@ -44,8 +45,9 @@ Cards by main deck (includes all corresponding subdecks)
 24 Read the story – clauses, reasons and clues: 120
 25 Open worlds, loot and post-game play: 35
 26 Capstone – play by reading: 119
+Reference – Essential game vocabulary: 20
 
-Focus vocabulary, reading practice and extended reference material are separated within chapters. Every glossary headword is included once. Mission preparation terms are chapter-tagged across the deck; additional recognition cards are organised under Mission preparation.
+Focus vocabulary, reading practice and extended reference material are separated within chapters. Every glossary headword has a recognition card; 16 supplementary entries reuse existing cards. Mission preparation terms are chapter-tagged across the deck; additional recognition cards are organised under Mission preparation.
 
 Practice preparation words are tagged by chapter; new recognition cards live in Practice preparation.
 
