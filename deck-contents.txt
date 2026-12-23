@@ -48,3 +48,5 @@ Cards by main deck (includes all corresponding subdecks)
 Focus vocabulary, reading practice and extended reference material are separated within chapters. Every glossary headword is included once. Mission preparation terms are chapter-tagged across the deck; additional recognition cards are organised under Mission preparation.
 
 Practice preparation words are tagged by chapter; new recognition cards live in Practice preparation.
+
+The 92 basic kana cards include the same visual memory clues as the book.

@@ -25,3 +25,5 @@ Version 1.4 replaces five repeated or near-repeated exercises with distinct prac
 Version 1.5 adds preparation for every guided mission: 62 new recognition cards plus chapter tags on 142 existing cards. All prior note IDs and page references remain stable.
 
 Version 1.6 clarifies the order of grammar teaching and supplies preparation for independent practice: 5 new recognition cards and 32 existing cards tagged. All prior note IDs and page references remain stable.
+
+Version 1.7 adds all 92 basic kana memory clues to the existing cards and updates printed references for the 385-page book. All note identities are retained.
