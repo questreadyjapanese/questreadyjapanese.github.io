@@ -1,6 +1,6 @@
 QUEST READY
 Learn Japanese by way of videogames
-Anki companion — First Edition · v1.1
+Anki companion — First Edition · v1.2
 Aaron K Green
 
 GET STARTED
@@ -66,3 +66,7 @@ UPDATES
 
 Official Anki documentation:
 https://docs.ankiweb.net/
+
+V1.2: language-proofreading refinements; same 3,493 stable note IDs, same
+381-page printed references. Import over the previous version to update
+existing notes without duplicating cards. Back up your collection first.

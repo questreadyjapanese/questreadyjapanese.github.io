@@ -11,3 +11,5 @@ This repository hosts the free flashcard companion to **Quest Ready** by Aaron K
 - [Credits and licence](credits.txt)
 
 The glossary adaptation incorporates JMdict under CC BY-SA 4.0. See the credits for details.
+
+Version 1.2 includes language-proofreading refinements and retains the original note IDs and page references.
