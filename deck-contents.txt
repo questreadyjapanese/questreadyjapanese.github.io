@@ -1,6 +1,6 @@
 QUEST READY — Companion deck contents
 
-3,555 cards • 26 chapters plus reading foundations
+3,560 cards • 26 chapters plus reading foundations
 
 Vocabulary headwords: 2500
 Kana recognition and marks: 230
@@ -14,6 +14,8 @@ Particle workshop: 43
 Character creation workshop: 33
 Additional mission preparation recognition: 62 (142 existing cards tagged for review)
 
+Additional practice preparation recognition: 5 (32 existing cards tagged for review)
+
 Cards by main deck (includes all corresponding subdecks)
 00 Reading foundations: 265
 01 Booting Up: 108
@@ -21,14 +23,14 @@ Cards by main deck (includes all corresponding subdecks)
 03 Who did what, and where: 145
 04 Verb groups – the two-test method: 99
 05 Read the endings, not just the roots: 121
-06 Numbers, counters, time and limits: 206
+06 Numbers, counters, time and limits: 207
 07 Maps, locations and quests: 238
 08 Command battles and character stats: 137
 09 Elements, effects and status ailments: 131
 10 Shops, equipment and inventory: 128
 11 Classes, progression and builds: 116
 12 Tactical RPGs – read the win condition: 135
-13 Action RPGs – read the tutorial: 127
+13 Action RPGs – read the tutorial: 128
 14 Dungeon crawlers and Mystery Dungeon: 116
 15 Monster raising and collecting: 135
 16 Hunting, gathering and material requests: 115
@@ -41,6 +43,8 @@ Cards by main deck (includes all corresponding subdecks)
 23 Science fiction and mecha RPG language: 123
 24 Read the story – clauses, reasons and clues: 120
 25 Open worlds, loot and post-game play: 35
-26 Capstone – play by reading: 116
+26 Capstone – play by reading: 119
 
 Focus vocabulary, reading practice and extended reference material are separated within chapters. Every glossary headword is included once. Mission preparation terms are chapter-tagged across the deck; additional recognition cards are organised under Mission preparation.
+
+Practice preparation words are tagged by chapter; new recognition cards live in Practice preparation.

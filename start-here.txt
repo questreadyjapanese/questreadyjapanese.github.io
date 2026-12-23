@@ -1,6 +1,6 @@
 QUEST READY
 Learn Japanese by way of videogames
-Anki companion — First Edition · v1.5
+Anki companion — First Edition · v1.6
 Aaron K Green
 
 GET STARTED
@@ -34,6 +34,9 @@ HOW TO STUDY ALONGSIDE THE BOOK
     search tag:mission_prep_ch02 (change 02 to the chapter number), or
     tag:mission_prep_character_creation for character creation. On desktop,
     you can also create a filtered deck using the same tag search.
+    Before independent practice, review the words on the preceding page.
+    Search tag:practice_prep_ch03 (change 03 to the chapter number).
+    New words are in the Practice preparation subdecks.
     Specific drill decks cover character creation, particles, counters,
     calendar labels and verb conjugation.
     Chapter 26 includes the complete quest notice needed for its exercises.
@@ -88,3 +91,8 @@ now have preparation vocabulary before the screen. Adds 62 recognition
 cards and tags 142 existing cards for 204 distinct preparation terms.
 All 3,493 existing note identities and printed page references are retained;
 3,555 total cards. Existing study history is preserved by normal updates.
+
+V1.6: clarifies beginner grammar and the learning sequence, with 37
+practice-preparation terms across 14 chapters: 5 new recognition cards and
+32 existing cards tagged. Existing note IDs and printed pages are unchanged.
+3,560 total cards.
