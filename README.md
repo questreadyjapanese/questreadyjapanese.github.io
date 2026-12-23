@@ -19,3 +19,5 @@ Version 1.2 includes language-proofreading refinements and retains the original 
 - [Download the printable particle wall chart](particle-wall-chart.pdf) (two-page PDF).
 
 Version 1.3 updates Chapter 1 question 5 without changing note IDs or page references.
+
+Version 1.4 replaces five repeated or near-repeated exercises with distinct practice, retaining all note IDs and references.

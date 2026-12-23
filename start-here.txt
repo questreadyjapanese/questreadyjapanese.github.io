@@ -1,6 +1,6 @@
 QUEST READY
 Learn Japanese by way of videogames
-Anki companion — First Edition · v1.3
+Anki companion — First Edition · v1.4
 Aaron K Green
 
 GET STARTED
@@ -73,3 +73,6 @@ existing notes without duplicating cards. Back up your collection first.
 
 V1.3: replaces the repeated Chapter 1 question 5 with a settings-menu
 question. All existing note identities and page references are retained.
+
+V1.4: five exercises revised for variety (Chapters 10, 17, 19, 25 and 26).
+All stable note IDs and printed page references remain unchanged.
