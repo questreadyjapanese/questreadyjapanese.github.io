@@ -1,6 +1,6 @@
 QUEST READY
 Learn Japanese by way of videogames
-Anki companion — First Edition · v1.0
+Anki companion — First Edition · v1.1
 Aaron K Green
 
 GET STARTED
@@ -41,7 +41,7 @@ WHAT THE CARDS SHOW
     Kana: written sound first, then romanisation and notes if needed.
     Kanji: starter characters, component families and combinations.
     Conjugation/counters: a specific recall prompt and the answer.
-    Book references point to the First Edition's 380-page PDF.
+    Book references point to the First Edition's 381-page PDF.
     The 2,500 reference headwords occur once each as vocabulary
     entries. Some related exercises intentionally revisit a term
     to practise a different skill.
