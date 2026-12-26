@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://questreadyjapanese.github.io/sitemap.xml
