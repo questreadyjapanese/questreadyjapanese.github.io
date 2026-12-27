@@ -1,8 +1,20 @@
-QUEST READY — FIRST EDITION ANKI COMPANION
+QUEST READY — COMPANION RESOURCE CREDITS
 Aaron K Green
 
+TRAINING GROUNDS AND KANA SLIDE
+Free browser games accompanying Quest Ready: Learn Japanese by Way
+of Videogames. Training Grounds contains original practice missions
+and fictional game interfaces; Kana Slide contains kana puzzles.
+Both can be played independently of the book or Anki deck.
+
+Japanese fonts are adapted from the Noto CJK font family, copyright
+Google Corporation, under the SIL Open Font License 1.1. The full
+font licence and attribution are embedded in each game.
+
+VOCABULARY AND FLASHCARD ATTRIBUTIONS
+
 VOCABULARY REFERENCE
-This package includes the selected and adapted Japanese-English
+The Anki companion includes the selected and adapted Japanese-English
 vocabulary reference from Quest Ready. The reference incorporates
 JMdict, copyright James William Breen and the Electronic Dictionary
 Research and Development Group (EDRDG). The source used in the book
@@ -11,7 +23,8 @@ Changes include selection and organisation by game topic, shortened
 or refined glosses, corrections, additional editorial terms and
 study-card presentation.
 
-The JMdict-derived vocabulary data (headwords, readings and glosses)
+Where JMdict-derived vocabulary data is used in the companion
+resources, that data (headwords, readings and glosses)
 is distributed under Creative Commons Attribution-ShareAlike 4.0
 International. Attribution and the licence must be kept when
 redistributing or adapting that material.
@@ -33,5 +46,5 @@ data derived from KanjiVG is credited under that licence.
 https://kanjivg.tagaini.net/
 https://creativecommons.org/licenses/by-sa/3.0/
 
-This is an independent educational companion for Anki-compatible
-software, not an official Anki or videogame publisher product.
+Quest Ready and its companion resources are independent educational
+products, not affiliated with Anki or any videogame publisher.
